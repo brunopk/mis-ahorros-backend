@@ -1,0 +1,12 @@
+server:
+  servlet:
+    session:
+      cookie:
+        same-site: LAX
+mis-ahorros:
+  security:
+    admin:
+      client-id: ${MIS_AHORROS_ADMIN_JWT_CLIENT_ID}
+      client-secret: ${MIS_AHORROS_ADMIN_JWT_CLIENT_SECRET}
+    jwt:
+      ttl-in-hours: 1
