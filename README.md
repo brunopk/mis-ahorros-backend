@@ -11,3 +11,18 @@ Required env vars: `MIS_AHORROS_ADMIN_JWT_CLIENT_ID`, `MIS_AHORROS_ADMIN_JWT_CLI
 ## Run
 
     SPRING_PROFILES_ACTIVE=local mvn spring-boot:run
+
+## Development
+
+
+This project uses [OpenSpec](https://github.com/Fission-AI/OpenSpec/) for development, for more information refer to the [OpenSpec](/doc/development.md#openspec) section in [`/doc/development.md`](/doc/development.md).
+
+For a comprehensive development guide including architecture, commands, testing, and linting, see [`CLAUDE.md`](CLAUDE.md).
+
+## Additional information
+
+Refer to [`/doc/development.md`](/doc/development.md) for more development related information (OpenSpec, properties, etc.)
+
+## Links
+
+[Fission-AI/OpenSpec/](https://github.com/Fission-AI/OpenSpec/)
