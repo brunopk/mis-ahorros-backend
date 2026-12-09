@@ -56,6 +56,23 @@ Package root: `com.bruno.misahorros`. Flow: `controllers` → `services` → `re
   - Any other exception becomes a generic `INTERNAL_SERVER_ERROR`
   - New error types go in the `ErrorCode` enum
 
+### Maven
+
+Conventions in [`pom.xml`](/pom.xml):
+
+- Declare every dependency twice:
+  - In `dependencies`, without `<version>`
+  - In `dependencyManagement`, with the version
+  - Exception: test dependencies (e.g. `spring-boot-starter-test`) only go in `dependencies`
+- Group dependencies with a comment, in the same order in both blocks:
+  - `<!-- Spring -->`
+  - `<!-- Database -->`
+  - `<!-- Other -->`
+- Versions:
+  - Spring Boot starters use the `${spring-boot-starter.version}` property
+  - Any other dependency has its version inline in `dependencyManagement`
+- Checkstyle (`maven-checkstyle-plugin`) runs the `check` goal in the `verify` phase and fails on errors
+
 ### Markdown
 
 - Reference files and folders as a link whose text is the path in code format, e.g. [`doc/db.md`](/doc/db.md)
