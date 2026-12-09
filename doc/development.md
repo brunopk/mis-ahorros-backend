@@ -34,3 +34,7 @@ openspec update
 
 See the [Workflow at a Glance](https://github.com/Fission-AI/OpenSpec/blob/main/docs/workflows.md#workflow-at-a-glance) section of OpenSpec's `workflows.md`. It shows which command to run in Claude Code at each stage of a change.
 
+
+## Spring properties
+
+It's recommended to install [Spring Boot Assistant](https://plugins.jetbrains.com/plugin/17747-spring-boot-assistant) plugin on IntelliJ IDEA for YAML autocompletion.
