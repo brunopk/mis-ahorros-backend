@@ -52,7 +52,8 @@ Examples:
 
 ### New Capabilities
 
-- `ledger`: append-only entries and derived balances per place and currency.
+- `ledger`: append-only entries.
+- `balances`: balances derived from the ledger entries, per place and currency, never stored.
 - `places`: containers (bank, exchange, wallet) that can hold several accounts or fixed-term deposits.
 - `currencies`: the supported currencies (`UYU`, `USD`), seeded in the database.
 - `operations`: a user action that writes one or more ledger entries, with a date.
