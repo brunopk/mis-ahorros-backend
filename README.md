@@ -69,6 +69,7 @@ For a comprehensive development guide including architecture, commands, testing,
 - Refer to [`/doc/db.md`](/doc/db.md) for MariaDB setup.
 - Refer to [`/doc/spring.md`](/doc/spring.md) for Spring tips (logging, OAuth2).
 - Refer to [`/doc/development.md`](/doc/development.md) for more development related information (OpenSpec, properties, etc.)
+- Refer to [`/doc/glossary.md`](/doc/glossary.md) for more information about the domain terms, such as place, operation and fixed-term deposit.
 
 ## Links
 
