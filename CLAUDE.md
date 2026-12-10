@@ -34,6 +34,10 @@ Package root: `com.bruno.misahorros`. Flow: `controllers` → `services` → `re
 
 ## Code conventions
 
+### Domain terms
+
+- Use the terms in [`doc/glossary.md`](/doc/glossary.md) in specs, code and docs
+
 ### Services and repositories
 
 - Each service is an interface (`FooService`) plus an implementation (`FooServiceImpl`)
@@ -55,6 +59,11 @@ Package root: `com.bruno.misahorros`. Flow: `controllers` → `services` → `re
   - Framework exceptions (e.g. bean validation, unreadable body) are handled there as `BAD_REQUEST`
   - Any other exception becomes a generic `INTERNAL_SERVER_ERROR`
   - New error types go in the `ErrorCode` enum
+
+### Commit messages
+
+- When generating a commit message for an OpenSpec change, use the exact name of the change
+  - The name is the folder name in [`openspec/changes/`](/openspec/changes/)
 
 ### Maven
 
